@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>George Bernandas | Developer & Creator Portfolio</title>
+  <meta name="description"
+    content="Personal portfolio of George Bernandas (GeorgeBernandas07) featuring web & mobile applications, 3D studios, education timeline, and Android APK downloads." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body
+  class="bg-[#09090b] text-white font-['Inter',sans-serif] overflow-x-hidden selection:bg-orange-500 selection:text-white">
+
+  <!-- Background Eclipse / Custom Background Container -->
+  <div id="hero-bg"
+    class="fixed inset-0 z-0 pointer-events-none bg-cover bg-center bg-no-repeat transition-all duration-700"
+    style="background-image: radial-gradient(circle at 68% 42%, rgba(255, 85, 0, 0.28) 0%, rgba(180, 40, 0, 0.12) 22%, rgba(9, 9, 11, 0.96) 55%);">
+    <!-- CSS Glowing Solar Eclipse Ring -->
+    <div id="eclipse-ring"
+      class="absolute right-[12%] md:right-[18%] top-[18%] w-[280px] h-[280px] md:w-[440px] md:h-[440px] rounded-full border-[3px] border-orange-500/90 shadow-[0_0_60px_15px_rgba(255,85,0,0.65),inset_0_0_50px_10px_rgba(255,120,0,0.45)] opacity-90">
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-[#09090b]"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 right-0 z-50 border-b border-orange-500/15 bg-black/50 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 group">
+        <div
+          class="w-10 h-10 rounded-lg border border-orange-500/60 bg-orange-500/10 flex items-center justify-center font-['Oswald'] text-xl font-bold text-orange-500 group-hover:bg-orange-500 group-hover:text-black transition">
+          GB
+        </div>
+        <div class="leading-tight">
+          <div class="text-xs tracking-[0.2em] font-semibold text-white">GEORGE</div>
+          <div class="text-xs tracking-[0.2em] text-orange-400">BERNANDAS</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-xs tracking-widest font-medium text-gray-300">
+        <a href="#home" class="hover:text-orange-400 transition">HOME</a>
+        <a href="#about" class="hover:text-orange-400 transition">ABOUT</a>
+        <a href="#projects" class="hover:text-orange-400 transition">PROJECTS</a>
+        <a href="#education" class="hover:text-orange-400 transition">EDUCATION</a>
+        <a href="#apks" class="hover:text-orange-400 transition">APK DOWNLOADS</a>
+        <a href="#contact" class="hover:text-orange-400 transition">CONTACT</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button id="edit-toggle"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs border border-white/15 bg-white/5 hover:border-orange-500/60 hover:text-orange-400 transition">
+          <i data-lucide="sliders" class="w-3.5 h-3.5"></i>
+          <span>Edit Mode</span>
+        </button>
+        <a href="#contact"
+          class="px-5 py-2 rounded-full text-xs font-semibold tracking-wider bg-gradient-to-r from-orange-600 to-orange-500 hover:from-orange-500 hover:to-amber-500 text-white shadow-[0_0_20px_rgba(249,115,22,0.4)] transition">
+          LET'S TALK
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="relative z-10 pt-20">
+
+    <!-- Hero Section -->
+    <section id="home"
+      class="min-h-[90vh] max-w-7xl mx-auto px-6 py-16 md:py-24 flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+      <!-- Left Copy -->
+      <div class="flex-1 space-y-6">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="inline-flex items-center gap-2 text-xs tracking-[0.2em] font-semibold text-orange-400">
+            <span class="w-2 h-2 rounded-full bg-orange-500 animate-pulse"></span>
+            HEY I AM <span id="owner-name">GEORGE BERNANDAS</span>
+          </span>
+          <span
+            class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/60 border border-orange-500/30 text-[11px] text-orange-300">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            PROFILE VIEWS: <strong id="view-count">1,240</strong>
+          </span>
+        </div>
+
+        <h1 class="font-['Oswald'] text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.02] tracking-tight uppercase">
+          I BUILD <br />
+          APPLICATIONS <br />
+          THAT <span class="text-orange-500 drop-shadow-[0_0_25px_rgba(249,115,22,0.5)]">INSPIRE</span>
+        </h1>
+
+        <p id="owner-bio" class="text-gray-300 text-sm sm:text-base max-w-lg leading-relaxed">
+          Developer &amp; Creator crafting digital experiences, interactive 3D web studios, mobile Android APKs, and
+          innovative hardware-software solutions.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#projects"
+            class="px-7 py-3 rounded-lg text-xs font-bold tracking-widest uppercase bg-gradient-to-r from-orange-600 to-orange-500 hover:from-orange-500 hover:to-amber-500 text-white shadow-[0_0_25px_rgba(249,115,22,0.45)] transition">
+            VIEW PROJECTS
+          </a>
+          <a href="#apks"
+            class="px-7 py-3 rounded-lg text-xs font-bold tracking-widest uppercase border border-orange-500/60 bg-orange-500/10 hover:bg-orange-500/20 text-orange-300 transition">
+            DOWNLOAD APKs
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-3 gap-6 max-w-md pt-6 border-t border-white/10">
+          <div>
+            <div class="font-['Oswald'] text-3xl font-bold text-white">20+</div>
+            <div class="text-[11px] tracking-widest text-gray-400">PROJECTS</div>
+          </div>
+          <div>
+            <div class="font-['Oswald'] text-3xl font-bold text-white">5+</div>
+            <div class="text-[11px] tracking-widest text-gray-400">MOBILE APKs</div>
+          </div>
+          <div>
+            <div class="font-['Oswald'] text-3xl font-bold text-white">10K+</div>
+            <div class="text-[11px] tracking-widest text-gray-400">DOWNLOADS</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Profile / Eclipse Focal Point -->
+      <div class="relative flex flex-col items-center">
+        <div
+          class="relative w-64 h-64 sm:w-80 sm:h-80 rounded-full p-2 border-2 border-orange-500/70 shadow-[0_0_50px_rgba(249,115,22,0.45)] bg-black/50 backdrop-blur-sm overflow-hidden">
+          <img id="profile-img" src="./assets/hero.jpg" alt="George Bernandas Profile"
+            class="w-full h-full object-cover rounded-full" />
+        </div>
+
+        <!-- Upload Controls (Visible in Edit Mode) -->
+        <div id="image-upload-panel" class="hidden mt-4 flex flex-wrap justify-center gap-2">
+          <label
+            class="cursor-pointer px-3 py-1.5 rounded-md text-xs bg-orange-500/20 border border-orange-500/50 text-orange-300 hover:bg-orange-500/30 transition">
+            Upload Profile Photo
+            <input type="file" id="upload-profile" accept="image/*" class="hidden" />
+          </label>
+          <label
+            class="cursor-pointer px-3 py-1.5 rounded-md text-xs bg-white/10 border border-white/20 text-gray-200 hover:bg-white/20 transition">
+            Upload Background
+            <input type="file" id="upload-bg" accept="image/*" class="hidden" />
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Tech Stack -->
+    <section id="about" class="max-w-7xl mx-auto px-6 py-12">
+      <div class="rounded-2xl border border-white/10 bg-black/60 backdrop-blur-xl p-8">
+        <h2 class="font-['Oswald'] text-2xl tracking-wider text-orange-500 mb-4">ABOUT &amp; TECH STACK</h2>
+        <p class="text-gray-300 text-sm leading-relaxed mb-6">
+          I build full-stack web applications, interactive 3D model viewports, and Android APKs using modern frameworks
+          and hardware prototyping platforms.
+        </p>
+        <div class="flex flex-wrap gap-2.5">
+          <span class="badge">React</span>
+          <span class="badge">Vite</span>
+          <span class="badge">TypeScript</span>
+          <span class="badge">Next.js</span>
+          <span class="badge">Tailwind CSS</span>
+          <span class="badge">Three.js</span>
+          <span class="badge">Capacitor</span>
+          <span class="badge">Node.js</span>
+          <span class="badge">ESP32-C3</span>
+          <span class="badge">Unreal Engine 5.9</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects, Education & APK Download Center Grid -->
+    <section class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+      <!-- Projects Column (6 cols) -->
+      <div id="projects" class="lg:col-span-5 space-y-5">
+        <h2 class="font-['Oswald'] text-2xl tracking-wider text-orange-500">MY PROJECTS</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+          <article class="glass-card">
+            <h3 class="font-semibold text-white text-lg">Leviathan-3D-Studio</h3>
+            <p class="text-xs text-gray-400 mt-1">Full-stack text-to-3D &amp; image-to-3D web viewport with .glb model
+              loading and textured relief mesh generation.</p>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <span class="chip">Vite</span><span class="chip">Three.js</span><span class="chip">Node.js</span>
+            </div>
+            <div class="flex gap-2 mt-4">
+              <a href="https://github.com/GeorgeBernandas07/Leviathan-3D-Studio" target="_blank" rel="noopener"
+                class="btn-sm-primary">SOURCE CODE</a>
+            </div>
+          </article>
+
+          <article class="glass-card">
+            <h3 class="font-semibold text-white text-lg">5g-pulse-pro</h3>
+            <p class="text-xs text-gray-400 mt-1">Mobile network monitoring &amp; optimization Android app built with
+              Capacitor, Vite, and Tailwind CSS.</p>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <span class="chip">Capacitor</span><span class="chip">Tailwind</span><span class="chip">Android</span>
+            </div>
+            <div class="flex gap-2 mt-4">
+              <a href="#apks" class="btn-sm-primary">GET APK</a>
+              <a href="https://github.com/GeorgeBernandas07/5g-pulse-pro" target="_blank" rel="noopener"
+                class="btn-sm-outline">SOURCE CODE</a>
+            </div>
+          </article>
+
+          <article class="glass-card">
+            <h3 class="font-semibold text-white text-lg">Leviathan AI Spark</h3>
+            <p class="text-xs text-gray-400 mt-1">Web-based AI assistant interface featuring voice interaction and a
+              frameless 3D speaking avatar.</p>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <span class="chip">React</span><span class="chip">Voice UI</span><span class="chip">3D Avatar</span>
+            </div>
+          </article>
+
+          <article class="glass-card">
+            <h3 class="font-semibold text-white text-lg">ai-3d-studio</h3>
+            <p class="text-xs text-gray-400 mt-1">Next.js &amp; TypeScript 3D generation studio with 360-degree viewing
+              designed for mobile deployment.</p>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Three.js</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Education Column (3 cols) -->
+      <div id="education" class="lg:col-span-3 space-y-5">
+        <h2 class="font-['Oswald'] text-2xl tracking-wider text-orange-500">EDUCATION &amp; TIMELINE</h2>
+        <div class="relative border-l-2 border-orange-500/40 pl-5 space-y-8 ml-2">
+          <div class="relative">
+            <span class="education-card">
+              <div class="flex items-center justify-between gap-2 flex-wrap">
+                <h3 class="text-base font-semibold text-white">Master's Degree (MCA)</h3>
+                <span class="education-badge">2021 - 2023</span>
+              </div>
+              <p class="text-sm text-orange-300 mt-1">PSNA College of Engineering and Technology / Anna
+                University,chennai</p>
+              <p class="text-xs text-gray-400 mt-1">Specialization, thesis/capstone, and key skills.</p>
+          </div>
+          <div class="relative">
+            <span class="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-orange-500/70"></span>
+            <h3 class="font-semibold text-white text-sm">Bachelor's Degree(BCA)</h3>
+            <p class="text-xs text-orange-300 mt-0.5">Sacred Heart College of Arts & Science /mk university,madurai</p>
+            <span class="text-[11px] text-gray-400">2018 - 2021</span>
+          </div>
+        </div>
+      </div>
+      <div class="relative">
+        <span class="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-orange-500/70"></span>
+        <h3 class="font-semibold text-white text-sm">Higher Secondary Education</h3>
+        <p class="text-xs text-orange-300 mt-0.5">R.C Higher secondary School, Periya Anakari Patty</p>
+        <span class="text-[11px] text-gray-400">2017 - 2018</span>
+
+      </div>
+      </div>
+      </div>
+
+      <!-- APK Download Center (4 cols) -->
+      <div id="apks" class="lg:col-span-4 space-y-5">
+        <div class="flex items-center justify-between">
+          <h2 class="font-['Oswald'] text-2xl tracking-wider text-orange-500">APK DOWNLOAD CENTER</h2>
+          <button id="open-guide-btn" class="text-xs text-orange-400 hover:underline">Install Guide</button>
+        </div>
+
+        <div id="apk-list" class="space-y-4">
+          <div
+            class="rounded-2xl border border-orange-500/50 bg-gradient-to-b from-orange-500/10 to-black/80 p-5 shadow-[0_0_30px_rgba(249,115,22,0.15)]">
+            <div class="flex items-start gap-3">
+              <div
+                class="w-11 h-11 rounded-xl bg-orange-500/20 border border-orange-500/40 flex items-center justify-center text-orange-400 shrink-0">
+                <i data-lucide="smartphone" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-white">5g-pulse-pro (v1.0)</h3>
+                <p class="text-[11px] text-gray-400 mt-0.5">File: app-debug.apk • Android 10+</p>
+              </div>
+            </div>
+            <a href="./assets/app-debug.apk" download
+              class="mt-4 w-full inline-flex items-center justify-center gap-2 py-2.5 rounded-lg bg-gradient-to-r from-orange-600 to-orange-500 hover:from-orange-500 hover:to-amber-500 text-xs font-bold tracking-wider uppercase transition">
+              <i data-lucide="download" class="w-4 h-4"></i>
+              DOWNLOAD APK (app-debug.apk)
+            </a>
+            <p class="text-[10px] text-orange-300/80 mt-2.5 text-center">
+              Note: Place your built APK inside <code>/assets/</code> before publishing.
+            </p>
+          </div>
+        </div>
+
+        <!-- Add APK Form (Visible in Edit Mode) -->
+        <form id="add-apk-form" class="hidden glass-card space-y-3 border-orange-500/40">
+          <h4 class="text-xs font-semibold text-orange-400 uppercase tracking-wider">Add New APK Release</h4>
+          <input type="text" id="apk-name" placeholder="App Name (e.g. Leviathan AI)" required
+            class="w-full px-3 py-2 rounded bg-black/60 border border-white/15 text-xs focus:outline-none focus:border-orange-500" />
+          <input type="text" id="apk-url" placeholder="APK Download URL or ./assets/file.apk" required
+            class="w-full px-3 py-2 rounded bg-black/60 border border-white/15 text-xs focus:outline-none focus:border-orange-500" />
+          <button type="submit"
+            class="w-full py-2 rounded bg-orange-500 hover:bg-orange-600 text-xs font-bold uppercase tracking-wider transition">Add
+            APK</button>
+        </form>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="relative z-10 border-t border-white/10 bg-black/70 backdrop-blur-md mt-12">
+    <div
+      class="max-w-7xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+      <div>George Bernandas © 2026 | Licensed under the MIT License</div>
+      <div class="flex items-center gap-5">
+        <a href="https://github.com/GeorgeBernandas07" target="_blank" rel="noopener"
+          class="hover:text-orange-400 inline-flex items-center gap-1.5 transition">
+          <i data-lucide="github" class="w-4 h-4"></i> GitHub
+        </a>
+        <a href="mailto:contact@example.com" class="hover:text-orange-400 inline-flex items-center gap-1.5 transition">
+          <i data-lucide="mail" class="w-4 h-4"></i> Contact
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Install Guide Modal -->
+  <div id="guide-modal"
+    class="hidden fixed inset-0 z-[100] bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="max-w-md w-full rounded-2xl border border-orange-500/40 bg-[#111114] p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-['Oswald'] text-xl text-orange-500 tracking-wide">HOW TO INSTALL APK</h3>
+        <button id="close-guide-btn" class="text-gray-400 hover:text-white"><i data-lucide="x"
+            class="w-5 h-5"></i></button>
+      </div>
+      <ol class="text-xs text-gray-300 space-y-2.5 list-decimal list-inside leading-relaxed">
+        <li>Click the <strong>Download APK</strong> button to save the file to your Android phone.</li>
+        <li>Open the downloaded <code>.apk</code> file from your browser or File Manager.</li>
+        <li>If prompted, tap <strong>Settings</strong> and enable <strong>Allow from this source</strong> (Install
+          Unknown Apps).</li>
+        <li>Tap <strong>Install</strong> and launch the app once finished.</li>
+      </ol>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
